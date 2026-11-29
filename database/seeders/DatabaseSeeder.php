@@ -249,5 +249,7 @@ Staff: classroom appointment updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
